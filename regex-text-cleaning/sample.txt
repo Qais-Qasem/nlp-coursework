@@ -1,0 +1,5 @@
+Please contact your adviser for more information.
+E-mail: adviser@example.com
+You can also read http://www.example.edu.,https://www.example.org/courses/nlp.
+You can call Tel:000000000000 or tel:00000000.
+Second address: student.help@example.com

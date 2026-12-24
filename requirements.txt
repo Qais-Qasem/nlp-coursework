@@ -1,0 +1,8 @@
+# versions I tested with, Python 3.12
+nltk==3.9.2
+scikit-learn==1.7.2
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.30.1
+# only needed for the FastText cell
+gensim==4.4.0

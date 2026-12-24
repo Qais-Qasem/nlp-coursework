@@ -1,0 +1,32 @@
+question	topic
+hello	greeting_en
+hey there	greeting_en
+how are you	how_are_you
+what is your name	name_en
+مرحبا	greeting_ar
+كيفك	how_are_you_ar
+شو اسمك	name_ar
+صباح الخير	morning
+what is nlp	what_is_nlp
+can you tell me what is nlp	what_is_nlp
+nlp prerequisites	nlp_prerequisites
+what is tokenization	tokenization
+tokenization	tokenization
+explain stemming	stemming
+what are stop words	stop_words
+how does tf-idf work	tf_idf
+what is a neural network	neural_network
+explain backpropagation	backpropagation
+what is a transformer	transformer
+when is the exam	exam
+i need help	help
+who is the instructor	instructor
+شو يعني nlp	what_is_nlp_ar
+ما هو nlp	what_is_nlp_ar
+التقطيع	tokenization_ar
+متى الامتحان	exam_ar
+شكرا	thanks_ar
+thank you	thanks_en
+history of computers	fallback
+highlight this text	fallback
+what is the weather today	fallback
